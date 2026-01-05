@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/eum
+    username: eum
+    password: eum
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  jwt:
+    issuer: enterprise-user-management
+    # Demo secret (do not use in production). Change for your own.
+    secret: "change-me-please-change-me-please-change-me-please"
+    accessMinutes: 15
+    refreshDays: 7
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui

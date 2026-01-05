@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: eum_postgres
+    environment:
+      POSTGRES_DB: eum
+      POSTGRES_USER: eum
+      POSTGRES_PASSWORD: eum
+    ports:
+      - "5432:5432"
+    volumes:
+      - eum_pgdata:/var/lib/postgresql/data
+volumes:
+  eum_pgdata:

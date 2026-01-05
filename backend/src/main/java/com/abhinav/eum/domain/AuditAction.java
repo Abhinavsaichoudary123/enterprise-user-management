@@ -1,0 +1,13 @@
+package com.abhinav.eum.domain;
+
+public enum AuditAction {
+  LOGIN_SUCCESS,
+  LOGIN_FAILURE,
+  REGISTER,
+  TOKEN_REFRESH,
+  LOGOUT,
+  USER_CREATED,
+  USER_UPDATED,
+  USER_STATUS_CHANGED,
+  PASSWORD_RESET
+}

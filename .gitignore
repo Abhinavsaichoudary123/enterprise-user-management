@@ -1,0 +1,22 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.log
+
+# Java
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.*
+backend/src/main/resources/application-prod.yml

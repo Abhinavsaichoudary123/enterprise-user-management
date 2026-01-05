@@ -1,0 +1,4 @@
+#!/bin/sh
+# Minimal Maven Wrapper launcher (delegates to system mvn if present).
+# If you want full wrapper, generate via `mvn -N wrapper:wrapper`.
+exec mvn "$@"
